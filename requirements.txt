@@ -1,0 +1,9 @@
+streamlit
+google-genai
+pypdf
+pydantic
+pandas
+python-dateutil
+python-dotenv
+ics
+plotly
